@@ -17,7 +17,7 @@ class Solution:
 
         return result
 
-        # НАИВНОЕ РЕШЕНИЕ: Time limit: O(n * m)
+        # Наивное решение: Time limit: O(n * m)
         # n, m = len(spells), len(potions)
         # pairs = [0] * n
 
