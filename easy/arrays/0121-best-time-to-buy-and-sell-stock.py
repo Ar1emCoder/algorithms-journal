@@ -1,12 +1,13 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        min_price = 1000000
-        max_merge = 0
+        min_price = float("inf")
+        max_prib = 0
+
         for price in prices:
-            min_price = min(price, min_price)
-            merge = price - min_price
-            max_merge = max(merge, max_merge)
-        return max_merge
+            max_prib = max(max_prib, price - min_price)
+            min_price = min(min_price, price)
+
+        return max_prib
 
 
 # Time Complexity: O(n) - один проход по массиву
