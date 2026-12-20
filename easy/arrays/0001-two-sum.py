@@ -1,24 +1,13 @@
-from typing import List
-
-
 class Solution:
-    def longestCommonPrefix(self, strs: List[str]) -> str:
-        # Находим самое короткое слово
-        small_st = strs[0]
-        for word in strs[1:]:
-            if len(small_st) > len(word):
-                small_st = word
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        ostat = {}
 
-        # Сравниваем каждую позицию
-        result = ""
-        for i in range(len(small_st)):
-            for word in strs:
-                if word[i] != small_st[i]:
-                    return result
-            result += small_st[i]
-
-        return result
+        for i, num in enumerate(nums):
+            ost = target - num
+            if ost in ostat:
+                return [ostat[ost], i]
+            ostat[num] = i
 
 
-# Time Complexity: O(S), где S — сумма длин всех строк в худшем случае
-# Space Complexity: O(1), так как храним только результирующую строку
+# Time Complexity: O(N), так как проходим в худшем случае все элементы
+# Space Complexity: O(N), так как создаём словарь = хеш таблицу остатков
