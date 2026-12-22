@@ -8,7 +8,7 @@ class Solution:
             return False
         return Counter(s) == Counter(t)
 
-    # Решение 2: вручную через dict (показывает понимание хеш-таблиц)
+    # Решение 2: вручную через dict (понимание хеш-таблиц)
     def isAnagram_manual(self, s: str, t: str) -> bool:
         if len(s) != len(t):
             return False
@@ -25,5 +25,5 @@ class Solution:
         return True
 
 
-# Time Complexity: O(N)
-# Space Complexity: O(N)
+# Time Complexity: O(N) - проходим по словарю
+# Space Complexity: O(N) - создаём словарь количества букв
