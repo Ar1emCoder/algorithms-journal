@@ -12,4 +12,4 @@ class Solution:
 
 
 # Time Complexity: O(N² log N) - N итераций цикла, каждая сортировка O(N log N)
-# Space Complexity: O(N) - sort() использует дополнительную память
+# Space Complexity: O(N) - sort() использует дополнительную память / сортированный массив
